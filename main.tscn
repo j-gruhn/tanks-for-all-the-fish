@@ -1,0 +1,29 @@
+[gd_scene load_steps=7 format=3 uid="uid://k5ea5het6k0r"]
+
+[ext_resource type="Script" uid="uid://1gw858mrlsko" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://cu5py3mfkn05g" path="res://art/grass.png" id="2_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://cglfdvscfvhyw" path="res://fish.tscn" id="2_h2yge"]
+[ext_resource type="Texture2D" uid="uid://bbjyeb8h3b8he" path="res://art/water.png" id="3_lquwl"]
+[ext_resource type="PackedScene" uid="uid://dkmru8hjs5q3j" path="res://tanks.tscn" id="5_lquwl"]
+[ext_resource type="PackedScene" uid="uid://cd6lnuq60ku58" path="res://ui.tscn" id="6_272bh"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_0xm2m")
+
+[node name="Grass" type="Sprite2D" parent="."]
+position = Vector2(639.5, 361.5)
+scale = Vector2(19.9844, 11.2344)
+texture = ExtResource("2_1bvp3")
+
+[node name="River" type="Node2D" parent="."]
+
+[node name="Water" type="Sprite2D" parent="River"]
+position = Vector2(640, 481)
+scale = Vector2(20.0938, 4.15625)
+texture = ExtResource("3_lquwl")
+
+[node name="Tanks" parent="." instance=ExtResource("5_lquwl")]
+
+[node name="Fish" parent="." instance=ExtResource("2_h2yge")]
+
+[node name="UI" parent="." instance=ExtResource("6_272bh")]

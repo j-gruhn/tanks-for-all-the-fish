@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://cglfdvscfvhyw"]
+
+[ext_resource type="Script" uid="uid://bsb0024x8hg0b" path="res://fish.gd" id="1_xfhir"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6ik3a"]
+
+[node name="Fish" type="Area2D"]
+script = ExtResource("1_xfhir")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_6ik3a")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(140.48, 131.82)
